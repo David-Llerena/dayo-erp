@@ -1,0 +1,43 @@
+# ===== Variables de entorno =====
+.env
+.env.local
+.env.*.local
+
+# ===== Java / Maven =====
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.idea/
+*.class
+*.jar
+*.war
+*.ear
+
+# ===== Node / Frontend =====
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== IDEs =====
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Docker =====
+docker-volumes/
+
+# ===== Backups =====
+*.sql.bak
+*.dump
+backups/

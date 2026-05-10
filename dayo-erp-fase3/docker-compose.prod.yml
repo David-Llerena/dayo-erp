@@ -1,0 +1,18 @@
+services:
+  backend:
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      LOGGING_LEVEL_COM_DAYO: INFO
+    restart: always
+
+  frontend:
+    restart: always
+
+  nginx:
+    restart: always
+    volumes:
+      - ./nginx/nginx.prod.conf:/etc/nginx/nginx.conf:ro
+
+  postgres:
+    restart: always
+    ports: []

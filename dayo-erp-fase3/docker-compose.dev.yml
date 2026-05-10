@@ -1,0 +1,20 @@
+services:
+  backend:
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      LOGGING_LEVEL_COM_DAYO: DEBUG
+    volumes:
+      - ./backend/src:/app/src
+      - maven_cache:/root/.m2
+
+  frontend:
+    build:
+      target: development
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/public:/app/public
+    command: npm run dev -- --host 0.0.0.0
+
+volumes:
+  maven_cache:
+    name: dayo_maven_cache
